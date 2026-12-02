@@ -18,6 +18,7 @@ An interactive Sales Performance Dashboard developed using Microsoft Power BI to
 
 ## Dashboard
 The Power BI report file (`Sales_Performance_Dashboard.pbix`) is available in this repository.
+![Sales Performance Dashboard](dashboard-preview.png)
 
 ## Objective
 To transform sales data into meaningful insights and support data-driven business decisions.
